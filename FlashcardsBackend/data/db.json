@@ -1,0 +1,173 @@
+{
+  "users": [
+    {
+      "username": "testuser",
+      "password": "$2b$10$B8otcH5DslqCckJEm0Jb9OHBm3umOn7xHihnZ9Hz5cl0cD7lVWbK."
+    },
+    {
+      "username": "admin",
+      "password": "$2b$10$39SjXtZCPat8.yulqBrkheDCI83U1k8dGU0CV3RYVz4yjtxuGcksK"
+    }
+  ],
+  "sets": [
+    {
+      "id": "1754468859746",
+      "name": "Test Set",
+      "description": "Test Description",
+      "defaultLanguage": "EN",
+      "translationLanguage": "ES",
+      "owner": "testuser",
+      "createdAt": "2025-08-06T08:27:39.746Z"
+    },
+    {
+      "id": "1754477393030",
+      "name": "aaa",
+      "description": "aaadesc",
+      "defaultLanguage": "PL",
+      "translationLanguage": "EN",
+      "owner": "admin",
+      "createdAt": "2025-08-06T10:49:53.030Z"
+    },
+    {
+      "id": "1754477498921",
+      "name": "bbb",
+      "description": "bbbdescbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "defaultLanguage": "PL",
+      "translationLanguage": "DE",
+      "owner": "admin",
+      "createdAt": "2025-08-06T10:51:38.921Z"
+    },
+    {
+      "id": "1754551965688",
+      "name": "ccc",
+      "description": "cccdesc",
+      "defaultLanguage": "DE",
+      "translationLanguage": "ES",
+      "owner": "admin",
+      "createdAt": "2025-08-07T07:32:45.688Z"
+    }
+  ],
+  "flashcards": [
+    {
+      "content": "Hello",
+      "translation": "Hola",
+      "language": "EN",
+      "translationLang": "ES",
+      "known": false,
+      "id": "1754468859753",
+      "setId": "1754468859746",
+      "owner": "testuser",
+      "createdAt": "2025-08-06T08:27:39.753Z"
+    },
+    {
+      "id": "1754477399543",
+      "setId": "1754477393030",
+      "language": "PL",
+      "content": "a",
+      "translation": "aa",
+      "translationLang": "EN",
+      "owner": "admin",
+      "known": true,
+      "createdAt": "2025-08-06T10:49:59.543Z"
+    },
+    {
+      "id": "1754477405784",
+      "setId": "1754477393030",
+      "language": "PL",
+      "content": "a2",
+      "translation": "aa",
+      "translationLang": "EN",
+      "owner": "admin",
+      "known": true,
+      "createdAt": "2025-08-06T10:50:05.784Z"
+    },
+    {
+      "id": "1754477421917",
+      "setId": "1754477393030",
+      "language": "PL",
+      "content": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "translation": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "translationLang": "EN",
+      "owner": "admin",
+      "known": false,
+      "createdAt": "2025-08-06T10:50:21.917Z"
+    },
+    {
+      "id": "1754477515849",
+      "setId": "1754477498921",
+      "language": "PL",
+      "content": "b",
+      "translation": "b",
+      "translationLang": "DE",
+      "owner": "admin",
+      "known": false,
+      "createdAt": "2025-08-06T10:51:55.849Z"
+    },
+    {
+      "id": "1754477523681",
+      "setId": "1754477498921",
+      "language": "PL",
+      "content": "bb",
+      "translation": "bb",
+      "translationLang": "DE",
+      "owner": "admin",
+      "known": false,
+      "createdAt": "2025-08-06T10:52:03.681Z"
+    },
+    {
+      "id": "1754477529914",
+      "setId": "1754477498921",
+      "language": "PL",
+      "content": "bbb",
+      "translation": "bbb",
+      "translationLang": "DE",
+      "owner": "admin",
+      "known": true,
+      "createdAt": "2025-08-06T10:52:09.914Z"
+    },
+    {
+      "id": "1754477538284",
+      "setId": "1754477498921",
+      "language": "PL",
+      "content": "b4",
+      "translation": "b4",
+      "translationLang": "DE",
+      "owner": "admin",
+      "known": true,
+      "createdAt": "2025-08-06T10:52:18.284Z"
+    },
+    {
+      "id": "1754551965688",
+      "setId": "1754551965688",
+      "content": "c",
+      "translation": "c",
+      "language": "DE",
+      "translationLang": "ES",
+      "known": false,
+      "owner": "admin",
+      "createdAt": "2025-08-07T07:32:45.688Z"
+    },
+    {
+      "id": "1754555599646",
+      "setId": "1754551965688",
+      "language": "DE",
+      "content": "cc",
+      "translation": "cc",
+      "translationLang": "ES",
+      "owner": "admin",
+      "known": false,
+      "createdAt": "2025-08-07T08:33:19.646Z"
+    },
+    {
+      "id": "1754558299684",
+      "setId": "1754477393030",
+      "language": "PL",
+      "content": "aaaa",
+      "translation": "aaaa",
+      "translationLang": "ES",
+      "owner": "admin",
+      "known": true,
+      "createdAt": "2025-08-07T09:18:19.684Z"
+    }
+  ]
+}
